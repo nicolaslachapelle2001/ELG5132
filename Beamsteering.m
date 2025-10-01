@@ -21,9 +21,9 @@ F = abs(top_term ./ bottom_term);
 
 figure;
 plot(theta, F, 'LineWidth', 1.5);
-xlabel('\theta_{norm} (degrees)');
-ylabel('|AF(\theta)|');
+xlabel('pi/2 - theta');
+ylabel('F(\theta)');
 title(sprintf('ULA Array Factor', N, d, theta0));
 grid on;
 xlim([-20 90]);
-legend('\theta_0 = 0°','\theta_0 = 30°','\theta_0 = 60°','Location','northeast');
+legend('tet0 = 0', 'tet0 = 30','tet0 = 60');
